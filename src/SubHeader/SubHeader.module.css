@@ -1,0 +1,265 @@
+@font-face {
+    font-family: 'DM_Sans_Italic';
+    src: url('src/assets/assets/fonts/DM_Sans/DMSans-Italic-VariableFont_opsz,wght.ttf');
+}
+
+
+.inputContainer{
+    position: relative;
+    width: 400px;
+    background-color: hsl(243, 23%, 24%);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.inputContainer input{
+    width: 100%;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    margin-left: 30px;
+    font-weight: 700;
+    color:white;
+}
+
+.inputContainer input::placeholder{
+    color: rgba(255, 255, 255, 0.664);
+    font-size: 1.2em;
+    font-weight: 700;
+
+}
+
+.inputContainer img{
+    position: absolute;
+    left: 13px;
+}
+
+.btn{
+    background-color: hsl(233, 67%, 56%);
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    width: 87px;
+}
+
+.headerContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.headerContainer>h2{
+    color: white;
+    font-size: 3rem;
+    margin-top: 0;
+
+}
+
+.countryContainer{
+    background-image: url(src/assets/assets/images/bg-today-large.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+    width: 636px;
+    height: 223px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 23px;
+    border-radius: 0;
+    border-radius: 17px;
+    position: relative;
+    top: 25px;
+    align-items: center;
+}
+
+.countryContainer>h1{
+    font-size: 100px;
+    color: white;
+    font-family: 'DM_Sans_Italic';
+}
+
+.countryContainer div{
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.countryContainer div>p{
+    margin-top: 0;
+    color: rgba(255, 255, 255, 0.774);
+}
+
+.countryContainer div>h2{
+    margin-bottom: 8px;
+}
+
+.stats{
+    display: flex;
+    flex-direction: column;
+    width: 135px;
+    background-color: hsl(243, 23%, 24%);
+    border-radius: 10px;
+    padding: 10px;
+    color: #ffffffa6;
+    gap: 9px;
+}
+
+.stats p{
+    margin-bottom: 0;
+}
+
+.stats h3{
+    margin-bottom: 0;
+    margin-top: 0;
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.foreCast{
+    background-color: hsl(243, 23%, 24%);
+    width: 67px;
+    padding: 6px;
+    border-radius: 10px;
+    /* gap: 2px; */
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 4px;
+}
+
+.foreCast div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.foreCast p{
+    margin: 0;
+}
+
+.timeCont{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: hsl(243deg 18.15% 28.55%);
+    align-items: center;
+    height: 40px;
+    border-radius: 10px;
+    padding: 8px;
+    color: white;
+}
+
+.timeCont>div{
+    display: flex;
+    gap: 3px;
+    align-items: center;
+}
+
+.timeCont>div>img{
+    width: 63px;
+}
+
+.hourlyCont{
+    display: flex;
+    flex-direction: row;
+    width: 300px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hourlyCont>p{
+    color: white;
+    font-weight: 800;
+}
+
+.hourlyMainContainer{
+    background-color: hsl(243, 23%, 24%);
+    padding: 10px;
+    border-radius: 10px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    position: relative;
+    bottom: 522px;
+    left: 718px;
+    z-index: 100;
+}
+
+.timeCont p{
+    margin: 0;
+}
+
+.mainContainer>p{
+    color: white;
+    position: relative;
+    z-index: 100;
+    top: 74px;
+    font-weight: 800;
+    font-size: 1.1em;
+}
+
+.dropdown{
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    background-color: hsl(243, 23%, 30%);
+    /* padding: 10px; */
+    align-items: center;
+    height: 26px;
+    width: 117px;
+    padding: 7px;
+    justify-content: space-around;
+    color: white;
+    border-radius: 10px;
+
+}
+
+.dropdown>img{
+    width: 18px;
+}
+
+.dropdown>p{
+    margin-bottom: 16px;
+}
+
+.dropdownContent{
+    position: absolute;
+    background-color: hsl(243, 27%, 20%);
+    padding: 10px;
+    width: 188px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    border-radius: 13px;
+    z-index: 1000;
+    /* top: 67px; */
+    bottom: 101px;
+    /* left: 60px; */
+    right: 159px;
+    display: none;
+}
+
+.dropdownContentVisible{
+    composes:dropdownContent;
+    display: flex;
+}
+
+.days{
+    width: 178px;
+    padding: 4px;
+    height: 30px;
+    background-color: transparent;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-left: 8px;
+}
+
+.daysClicked{
+    background-color: hsl(243deg 18.15% 28.55%);
+}

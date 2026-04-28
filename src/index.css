@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'DM_Sans';
+  src: url('src/assets/assets/fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf');
+}
+
+
+body{
+  background-color: hsl(243, 96%, 9%);
+  box-sizing: content-box;
+  font-family: 'DM_Sans';
+}
+
+#root{
+  padding: 51px;
+}
