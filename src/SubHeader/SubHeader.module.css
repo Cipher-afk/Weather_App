@@ -1,3 +1,8 @@
+:root{
+    --inner-div:hsl(243deg 18.15% 28.55%);
+    --main-div:hsl(243, 23%, 24%);
+}
+
 @font-face {
     font-family: 'DM_Sans_Italic';
     src: url('src/assets/assets/fonts/DM_Sans/DMSans-Italic-VariableFont_opsz,wght.ttf');
@@ -10,6 +15,10 @@
     background-color: hsl(243, 23%, 24%);
     padding: 10px;
     border-radius: 10px;
+}
+
+.inputContainer:hover{
+    cursor: pointer;
 }
 
 .inputContainer input{
@@ -43,6 +52,10 @@
     border: none;
     outline: none;
     width: 87px;
+}
+
+.btn:hover{
+    cursor: pointer;
 }
 
 .headerContainer{
@@ -218,6 +231,10 @@
 
 }
 
+.dropdown:hover{
+    cursor: pointer;
+}
+
 .dropdown>img{
     width: 18px;
 }
@@ -243,6 +260,10 @@
     display: none;
 }
 
+.dropdownContent:hover{
+    cursor:pointer;
+}
+
 .dropdownContentVisible{
     composes:dropdownContent;
     display: flex;
@@ -261,5 +282,50 @@
 }
 
 .daysClicked{
+    composes:days;
     background-color: hsl(243deg 18.15% 28.55%);
+}
+
+.locations{
+    background-color: var(--main-div);
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    position: absolute;
+    z-index: 1000;
+    padding-left: 10px;
+    padding: 10px;
+    gap: 0px;
+    top: 275px;
+}
+
+.locationsVanish{
+    composes:locations;
+    display: none;
+}
+
+.city{
+    background-color: var(--inner-div);
+    width: 95%;
+    height: 20%;
+    padding-right: 7px;
+    display: flex;
+    align-items: center;
+    padding: 7px;
+    border-radius: 5px;
+    color: white;
+}
+
+.city:hover{
+    cursor: pointer;
+}
+
+.cityVanish{
+    composes:city;
+    background-color: transparent;
+}
+
+.city>p{
+    margin: 0;
 }

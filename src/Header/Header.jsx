@@ -2,11 +2,28 @@ import { useState,createContext,useContext } from "react"
 import { weatherContext } from "../Contexts"
 import styles from "./Header.module.css"
 
+function unitsToggle(e,measureClicked,setMeasureClicked){
+    let currentElement = e.target
+    let firstChild = currentElement.firstElementChild
+    let lastChild = currentElement.lastElementChild
+    currentElement.className = styles.measurementsClicked
+    lastChild.className = styles.imgVisible
+    firstChild.className = styles.paragraphVisible
+    measureClicked !== null ?
+    (measureClicked.className = styles.measurements,
+    measureClicked.firstElementChild.className = styles.paragraphVanish,
+    measureClicked.lastElementChild.className = styles.imgVanish):null
+    setMeasureClicked(currentElement)
+}
+
 function Units({unit,values}){
+    const [measureClicked,setMeasureClicked] = useState(null)
     let unitValues = values.map((value,index)=>
-    <div className={styles.measurements}>
-        <p>{value}</p> 
-        <img src='src\assets\assets\images\icon-checkmark.svg' alt="tick" srcset="" className={null}/>
+    <div className={styles.measurements} key={index} onClick={(e)=>{unitsToggle(e,measureClicked,setMeasureClicked)}}>
+        <p onClick={(e)=>{
+            e.stopPropagation()
+        }} className={styles.paragraphVanish}>{value}</p> 
+        <img src='src\assets\assets\images\icon-checkmark.svg' alt="tick" srcset="" className={styles.imgVanish}/>
     </div>
     )
     return(

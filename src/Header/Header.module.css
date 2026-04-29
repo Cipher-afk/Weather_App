@@ -9,20 +9,34 @@
     flex-direction: row;
     background-color: transparent;
     justify-content: space-between;
-    width: 159px;
+    align-items: center;
+    width: 179px;
+    height: 38px;
+    border-radius: 7px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.paragraphVanish{
+    z-index: -100;
+}
+
+.paragraphVisible{
+    z-index: 100;
 }
 
 .unitContainer>p{
     margin: 10px 0px 9px 0px;
+    color: #ffffffa3;
 }
 
 hr{
     width: 100%;
 }
 
-.clicked{
+.measurementsClicked{
     composes:measurements;
-    background-color: hsl(243, 27%, 20%);
+    background-color: hsl(243deg 18.15% 28.55%);
 }
 
 
@@ -74,3 +88,10 @@ hr{
     font-size: 1.2em;
 }
 
+.imgVisible{
+    display: block;
+}
+
+.imgVanish{
+    display: none;
+}
